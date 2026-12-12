@@ -5,10 +5,10 @@ Ein Projekt ist ein Ordner.
 
 ## Projekte
 
-| Projekt | Worum es geht | Quest |
-|---|---|---|
-| [TreibHolz](./treibholz/) | Obsidian-Vault für eine reisende Treibholz-Marke: Strand → Werkstatt → Netz, mit Skills für Claude Code. | [parzival-3000.com/quests/treibholz](https://www.parzival-3000.com/quests/treibholz) |
-| [trendrider](./trendrider/) | Die Regeln der Trendfolger-Schule, an echten Kursdaten gegen blinden Einstieg nachgemessen — Mess-Skripte (Python). | — |
+| Projekt | Worum es geht |
+|---|---|
+| [TreibHolz](./treibholz/) | Obsidian-Vault für eine reisende Treibholz-Marke: Strand → Werkstatt → Netz, mit Skills für Claude Code. |
+| [trendrider](./trendrider/) | Die Regeln der Trendfolger-Schule, an echten Kursdaten gegen blinden Einstieg nachgemessen — Mess-Skripte (Python). |
 
 ## Herunterladen
 
