@@ -125,4 +125,4 @@ Wenn die Auswahl nichts trennt und die Schule das im Grunde selbst sagt: Warum r
 
 ---
 
-Kollektiv Parzival 3000 · [parzival-3000.com](https://www.parzival-3000.com)
+Kollektiv Parzival 3000
